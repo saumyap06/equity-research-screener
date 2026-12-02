@@ -443,15 +443,3 @@ else:
 
 st.divider()
 st.caption("Built with Python & Streamlit")
-import yfinance
-with st.expander("Debug (temporary)"):
-    st.write("yfinance version:", yfinance.__version__)
-    t = yf.Ticker("BAJFINANCE.NS")
-    try:
-        st.write("price history rows:", len(t.history(period="1mo")))
-    except Exception as e:
-        st.write("history error:", repr(e))
-    try:
-        st.write("info fields returned:", len(t.info))
-    except Exception as e:
-        st.write("info error:", repr(e))
